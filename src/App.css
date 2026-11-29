@@ -1,0 +1,52 @@
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  overflow-x: clip;
+  font-family: "Pretendard Variable", Pretendard, sans-serif;
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+.page-container {
+  position: relative;
+  width: 100%;
+}
+
+/* 메인 화면 완전히 고정 */
+.main-wrapper {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  z-index: 1;
+  overflow: hidden;
+}
+
+/* About 화면이 메인 화면을 덮으며 등장 */
+.about-wrapper {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  margin-top: 100vh;
+  background: #f5f5f0;
+  z-index: 2;
+}

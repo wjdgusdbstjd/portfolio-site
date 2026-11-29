@@ -1,0 +1,287 @@
+.about-page {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  background: #ffffff;
+  color: #000000;
+  padding: 5vw 3.5vw 10vw;
+  text-align: left; /* 추가 */
+}
+
+
+/* ==============================
+   01. WHO I AM
+============================== */
+
+.about-heading {
+  width: 100%;
+  height: 30vw;
+  text-align: center;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.about-heading h4 {
+  font-size: 1.3vw;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  margin-bottom: 2vw;
+}
+
+.about-heading h2 {
+  font-size: 2.5vw;
+  font-weight: 500;
+  line-height: 1.35;
+  letter-spacing: -0.06em;
+}
+
+
+/* ==============================
+   02. INTRODUCTION
+============================== */
+
+.about-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  position: relative;
+  width: 100%;
+  margin-top: 12vw;
+}
+
+.about-left {
+  width: 65%;
+  min-width: 0;
+}
+
+.about-intro-text {
+  width: 100%;
+  min-height: 33.15vw;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.about-intro-text h2 {
+  font-size: 3.3vw;
+  font-weight: 750;
+  line-height: 1.4;
+  letter-spacing: -0.06em;
+  color: #aaaaaa;
+}
+
+.about-intro-text p {
+  margin-top: 3vw;
+  font-size: 1.25vw;
+  font-weight: 500;
+  line-height: 1.7;
+  letter-spacing: -0.04em;
+  color: #aaaaaa;
+}
+
+
+/* 프로필 이미지 영역 */
+.about-profile {
+  position: sticky;
+  top: 8vh;
+
+  width: 30.5%;
+  aspect-ratio: 0.92;
+  flex-shrink: 0;
+
+  background-color: #d9d9d9;
+  overflow: hidden;
+}
+
+.about-profile img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+/* ==============================
+   03. ABOUT INFORMATION
+============================== */
+
+.about-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4vw;
+  margin-top: 5.5vw;
+  padding-bottom: 10vw;
+}
+
+.about-info h4 {
+  font-size: 1.3vw;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  margin-bottom: 1.5vw;
+}
+
+.about-info p,
+.about-info span,
+.about-info h5 {
+  font-size: 1.15vw;
+  font-weight: 500;
+  line-height: 1.55;
+  letter-spacing: -0.04em;
+}
+
+
+/* EXPERIENCE */
+
+.about-experience {
+  display: flex;
+  flex-direction: column;
+}
+
+.experience-item {
+  display: flex;
+  align-items: center;
+  gap: 1.8vw;
+  margin-bottom: 0.5vw;
+}
+
+
+/* WHAT I DO */
+
+.about-skills {
+  display: flex;
+  flex-direction: column;
+}
+
+.skill-item {
+  margin-bottom: 1vw;
+}
+
+.skill-item:last-child {
+  margin-bottom: 0;
+}
+
+
+/* PROJECT MAP */
+
+.about-project-map {
+  display: flex;
+  flex-direction: column;
+}
+
+
+/* ==============================
+   04. WORK
+============================== */
+
+.about-work {
+  display: flex;
+  justify-content: flex-end;
+  width: 100%;
+  margin-top: 18vw;
+}
+
+.about-work button {
+  display: flex;
+  align-items: center;
+  gap: 1vw;
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  background: transparent;
+  color: #000000;
+  font-family: inherit;
+  font-size: 10vw;
+  font-weight: 500;
+  letter-spacing: -0.07em;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.about-work button span {
+  display: inline-block;
+  transition: transform 0.4s ease;
+}
+
+.about-work button:hover span {
+  transform: translate(0.5vw, -0.5vw);
+}
+
+
+/* ==============================
+   LIQUID TEXT INTERACTION
+============================== */
+
+.liquid-text {
+  position: relative;
+  width: 100%;
+}
+
+
+/* 기본 회색 텍스트 */
+
+.about-intro-text .liquid-text-base {
+  position: relative;
+  color: #aaaaaa;
+}
+
+
+/* 검은색 잉크 텍스트 */
+
+.about-intro-text .liquid-text-ink {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+
+  color: #000000;
+  opacity: 0;
+
+  mask-image: linear-gradient(
+    transparent,
+    transparent
+  );
+
+  -webkit-mask-image: linear-gradient(
+    transparent,
+    transparent
+  );
+
+  pointer-events: none;
+  user-select: none;
+
+  will-change: mask-image, opacity;
+}
+
+
+
+
+
+/* ==============================
+   WHO I AM REVEAL INTERACTION
+============================== */
+
+/* WHO I AM 글자별 마스킹 */
+
+.about-heading-char {
+  display: inline-block;
+}
+
+
+/* 이름 및 직무 마스킹 영역 */
+
+.about-heading-mask {
+  display: block;
+  overflow: hidden;
+}
+
+
+/* 아래에서 위로 움직이는 텍스트 */
+
+.about-heading-line {
+  display: block;
+  will-change: transform, opacity;
+}
